@@ -31,9 +31,6 @@ public class EnemyController : MonoBehaviour
         Destroy(GetComponent<Rigidbody>());
         Destroy(anim);
         Destroy(GetComponent<CapsuleCollider>());
-
-        gameObject.GetComponentInChildren<Rigidbody>()
-
         Destroy(this);
     }
 }

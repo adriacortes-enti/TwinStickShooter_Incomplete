@@ -45,7 +45,6 @@ public class RaycastGun : MonoBehaviour
             line.SetPosition(1, transform.position + transform.forward * 1000);
 
             hit.transform.gameObject.GetComponent<EnemyController>().Kill();
-            hit.transform.gameObject.GetComponent<Rigidbody>().AddForce(transform.forward * 1000);
         }
     }
 }

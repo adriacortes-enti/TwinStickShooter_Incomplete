@@ -3440,10 +3440,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   line: {fileID: 2145021481}
   lineFadeSpeed: 10
+  mask:
+    serializedVersion: 2
+    m_Bits: 247
   knockbackForce: 25
   lookAtMask:
     serializedVersion: 2
-    m_Bits: 65
+    m_Bits: 64
   maxDistance: 1000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
