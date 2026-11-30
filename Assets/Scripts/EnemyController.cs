@@ -28,6 +28,9 @@ public class EnemyController : MonoBehaviour
 
     public void Kill()
     {
-
+        Destroy(GetComponent<Rigidbody>());
+        Destroy(anim);
+        Destroy(GetComponent<CapsuleCollider>());
+        Destroy(this);
     }
 }
